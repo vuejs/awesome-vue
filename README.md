@@ -1460,6 +1460,7 @@ _Move a DOM node to a target DOM node_
 #### Miscellaneous
 
 - [v-github-icon](https://github.com/vinayakkulkarni/v-github-icon) - easily add "that" tiny GitHub icon on the right/left corner of your Vue components/libraries demos' 🤙
+- [vue-layerx](https://github.com/xuyimingwork/vue-layerx) - Open existing dialog / drawer components (Element Plus, Ant Design Vue, Vuetify, etc.) imperatively with Promise results, and reuse their content as ordinary components. Vue 2.7 & 3.
 
 #### WebGL
 
