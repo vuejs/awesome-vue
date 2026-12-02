@@ -1593,6 +1593,8 @@ _Utilities for building / compiling / bundling / loading assets_
 - [vue-safe-html](https://github.com/ecosia/vue-safe-html) - Vue.js directive which renders sanitised HTML dynamically.
 - [@skirtle/vue-vnode-utils](https://github.com/skirtles-code/vue-vnode-utils) - Helper functions for working with slot VNodes inside render functions in Vue 3
 
+- [ew-vue-component](https://github.com/eveningwater/ew-vue-component) - A Vue 3 dynamic component wrapper with async loading, automatic retries, caching, an error boundary, i18n messages and a built-in devtools panel.
+
 #### Web Sockets
 
 
