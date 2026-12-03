@@ -581,7 +581,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [vixl](https://github.com/vixl-ai/vixl) - Local-first desktop coding agent, an alternative to Cursor, Antigravity, and VS Code agents. Built with Vue, TypeScript, and Tauri. Progressive tool discovery keeps local model prefills smaller.
 - [Oxynote](https://github.com/oxynote/oxynote) - Self-hosted collaborative documentation built with Nuxt 4, Tiptap and Yjs: live Prometheus charts as editor blocks, draft reviews with visual diffs, and an Electron desktop build.
 - [EdgeChat](https://github.com/aozorae/Edgechat) - Open-source team chat built with Vue 3, Vite, and Cloudflare Workers, with group and direct messages, Telegram bridging, file sharing, and WebRTC voice calls.
-- [Knovum](https://github.com/madebyzan/knovum) - Local-first desktop workspace for research and learning: bring notes, PDFs, webpages and recordings into one place and get AI answers that cite the exact page, paragraph or timestamp they came from. Built with Vue 3, TypeScript, and Tauri.
+- [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built with Vue 3, TypeScript, and Tauri.
 
 ### Commercial Products
 
