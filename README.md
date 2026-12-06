@@ -1619,6 +1619,7 @@ _Integrate with services or other frameworks_
 - [@rollgate/sdk-vue](https://github.com/rollgate/sdks/tree/main/packages/sdk-vue) - Vue 3 feature flag SDK with composables, gradual rollouts, A/B testing and real-time updates. Backend: [Rollgate](https://rollgate.io)
 - [@agentskit/vue](https://github.com/AgentsKit-io/agentskit) - Vue 3 composable and headless chat components for building AI agents, with streaming, tools, memory and RAG.
 - [recaptcha-vue](https://github.com/Souhailmakni/recaptcha-vue) - Google reCAPTCHA v2 and v3 (score-based) via a single version prop, with v-model support, TypeScript and zero dependencies.
+- [@logbrew/vue](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-vue) - Vue 3 plugin for error tracking. Sends each component error as an issue with the component name and stack, plus route breadcrumbs and a page trace. Backend: [LogBrew](https://logbrew.co)
 
 #### Vue CLI Plugins
 
