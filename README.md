@@ -857,6 +857,7 @@ _Set of components + responsive layout system_
 - [@oneflowui/ui](https://github.com/qixi54/oneui) - Vue 3 + TypeScript component library for task management views, featuring Table, Kanban, Gantt timeline, Gallery, AI Chat, Dashboard charts, Rich Text Editor, MermaidChart and more. 75+ components out of the box.
 - [Nuxt UI](https://github.com/nuxt/ui) - 125+ accessible and customizable components for Vue and Nuxt, built with Tailwind CSS and Reka UI.
 - [OpenVue](https://github.com/openvi-foundation/openvue) - MIT-licensed Vue 3 UI component library with a complete set of themable components, forked from PrimeVue 4.5.5.
+- [Orvain UI](https://orvain.dev) - Design system for Vue and React with 34 free components, a Figma library and an MCP server for AI coding tools.
 
 #### Mobile
 
