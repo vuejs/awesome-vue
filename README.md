@@ -938,7 +938,6 @@ _Set of admin template_
 _Layout for the overall / main view_
 
 - [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) - A draggable and resizable grid layout, for Vue.js.
-- [Syncfusion Dashboard Layout](https://www.syncfusion.com/vue-components/vue-dashboard-layout) - Vue 3 dashboard layout component with draggable and resizable panels.
 - [vue-masonry](https://github.com/shershen08/vue-masonry) - Vue.js directive for masonry blocks layouting.
 - [vue-virtual-scroll-list](https://github.com/tangbc/vue-virtual-scroll-list) - A vue (2.x) component support big data by using virtual scroll list.
 - [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) - Component to scroll a large amount of elements efficiently (Vue 2.x).
@@ -950,6 +949,7 @@ _Layout for the overall / main view_
 - [vue-virtual-waterfall](https://github.com/lhlyu/vue-virtual-waterfall) - A virtual waterfall component for Vue 3.x.
 - [vue-stack-grid](https://github.com/chiribuc/vue-stack-grid) - A Vue 3 component designed to make creating dynamic, responsive grid layouts easy and efficient.
 - [virtual-scroll](https://github.com/pdanpdan/virtual-scroll) - High-performance Vue 3 virtual scroll library designed to handle massive lists with ease. Supports vertical, horizontal, and bidirectional (grid) scrolling, dynamic item sizes using ResizeObserver, full support for Right-to-Left (RTL) layouts, build in a11y.
+- [Syncfusion Dashboard Layout](https://www.syncfusion.com/vue-components/vue-dashboard-layout) - Vue 3 dashboard layout component with draggable and resizable panels.
 
 ### UI Components
 
@@ -1178,7 +1178,6 @@ _Display non-editable events in a Calendar_
 #### Miscellaneous
 
 - [vue-kanban](https://github.com/BrockReece/vue-kanban) - A flexible drag and drop kanban board component
-- [Syncfusion Kanban](https://www.syncfusion.com/gantt-sdk/vue-kanban-board) - Vue 3 Kanban board with swimlanes, card templates, WIP limits and drag-and-drop.
 - [v-offline](https://github.com/vinayakkulkarni/v-offline) - Simple, tiny and easy to use detection of offline & online events for your Vue app (less than 390b minified)
 - [vue-connection-listener](https://github.com/Botre/vue-connection-listener) - Vue event bus plugin listening for online/offline changes.
 - [vue-prom](https://github.com/Botre/vue-prom) - Vue promise wrapper component.
@@ -1200,6 +1199,7 @@ _Display non-editable events in a Calendar_
 - [vuehex](https://github.com/vvollers/vuehex) - Fast, virtualized hex viewer and editor for Vue 3. View and edit binary data. [Demo](https://vvollers.github.io/vuehex/demo/)
 - [icon-picker](https://github.com/noeGnh/icon-picker) component libraries for Vue 3 and React, both searching icons live from Iconify (150+ icon sets, 200,000+ icons).
 - [custom-highlight](https://github.com/roydukkey/custom-highlight) - A Vue directive for styling arbitrary text within elements using the CSS Custom Highlight API. [Docs](https://custom-highlight.pages.dev/)
+- [Syncfusion Kanban](https://www.syncfusion.com/gantt-sdk/vue-kanban-board) - Vue 3 Kanban board with swimlanes, card templates, WIP limits and drag-and-drop.
 
 #### Tabs
 
