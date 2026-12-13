@@ -1516,6 +1516,7 @@ _Internationalization / L10n / localization / translation_
 - [Loccy](https://loccy.dev) - Effortless Vue-i18n management in VS Code-based editors, featuring smart AI translations and key suggestions.
 - [@i18n-micro/vue](https://github.com/s00d/nuxt-i18n-micro/tree/main/packages/vue) - Lightweight Vue 3 i18n bindings with strategy-based routing; part of the i18n-micro ecosystem.
 - [Lingui](https://lingui.dev/tutorials/vue) - Internationalization for Vue 3. Write messages in plain language right in your templates, and Lingui takes care of the rest.
+- [whisper-i18n](https://github.com/Shilo/whisper-i18n) - Tiny i18n for Vue 3 with lazy-loaded locales, plurals and Intl formatting. A 1.4 kB core and a small `useWhisper` composable.
 
 #### Custom Events
 
