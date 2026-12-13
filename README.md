@@ -807,6 +807,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [vue-announcer](https://github.com/vue-a11y/vue-announcer) - A simple way with Vue to announce any useful information for screen readers.
 - [vue-focus-lock](https://github.com/theKashey/vue-focus-lock) - It is a trap! A lock for a Focus. A11y util for scoping a focus.
 - [eslint-plugin-vuejs-accessibility](https://github.com/vue-a11y/eslint-plugin-vuejs-accessibility) - Vue.js accessibility eslint-plugin managed by @vue-a11y .
+- [AllyCat](https://github.com/AllyCatHQ/allycat-core) - CLI that scans Vue single-file components, JSX/TSX, Angular and HTML source for WCAG issues with axe-core rules, without running the app, and reports exact line numbers.
 
 ## Components & Libraries
 
