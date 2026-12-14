@@ -766,6 +766,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [User Friendly Justice Data](https://justicemoroccoprototype.hiil.org/) - Explore justice data from Morocco.
 - [Vue Play](https://www.vueplay.com) - Create Vue components and applications in an interactive / visual drag & drop designer.
 - [Yahya J. Aifit's Portfolio Site](https://yja.me) - Portfolio site that inspired by the appearance of desktop operating system.
+- [TuKuai OS](https://xn--udsye.art/) - Retro pixel-art cyberpunk interactive personal Web OS built with Vue 3 and Tailwind CSS, featuring desktop windows, music player, drawing board, and retro game emulators.
 
 ### Enterprise Usage
 
