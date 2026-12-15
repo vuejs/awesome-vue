@@ -1524,7 +1524,7 @@ _Internationalization / L10n / localization / translation_
 
 _LocalStorage etc._
 
-- [vue-smart-state](https://github.com/LuigiDavideMicca/vue-smart-state) - Type-safe useState for Vue 3 persisted to localStorage, sessionStorage or cookies, with cross-tab sync, TTL, versioned migrations, schema validation and SSR-safe hydration.
+- [@smart-state/vue](https://github.com/LuigiDavideMicca/smart-state/tree/main/packages/vue) - Persisted useState for Vue 3 with TTL, cross-tab sync, versioned migrations, Standard Schema validation, IndexedDB and SSR-safe hydration.
 
 
 #### State Management
