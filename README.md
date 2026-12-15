@@ -1524,6 +1524,8 @@ _Internationalization / L10n / localization / translation_
 
 _LocalStorage etc._
 
+- [@smart-state/vue](https://github.com/LuigiDavideMicca/smart-state/tree/main/packages/vue) - Persisted useState for Vue 3 with TTL, cross-tab sync, versioned migrations, Standard Schema validation, IndexedDB and SSR-safe hydration.
+
 
 #### State Management
 
