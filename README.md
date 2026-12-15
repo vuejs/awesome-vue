@@ -603,6 +603,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [Litlyx](https://litlyx.com) - AI-powered web analytics platform. Open-source alternative to Google Analytics 4 and Mixpanel.
 - [Fynk](https://fynk.com) - Contract creation, signing, and management platform.
 - [Beekeeper Studio](https://www.beekeeperstudio.io) - Cross-platform SQL editor and database client built with Vue.js and Electron, with a free open-source Community Edition.
+- [12happy](https://app.12hpy.com/) - Uptime monitoring and status pages; the console and the public status pages are built with Vue 3, Vite and Pinia, and the free plan covers 50 monitors and one public status page.
 
 
 ### Apps/Websites
