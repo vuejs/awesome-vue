@@ -1158,6 +1158,7 @@ _Display non-editable events in a Calendar_
 - [vue-qrcode-reader](https://github.com/gruhn/vue-qrcode-reader) - A set of Vue.js components for detecting and decoding QR codes.
 - [vue3-qr-reader](https://github.com/HJ29/vue3-qr-reader) - A Vue 3 QR reader component. Refactor vue-qrcode-reader for vue 3 compatibility.
 - [qrcode.vue](https://github.com/scopewu/qrcode.vue) - A Vue.js component to generate qrcode. Supports both Vue 2 and Vue 3.
+- [qrdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) - Vue 3 and Nuxt components for styled QR codes (dot and eye patterns, gradients, logos, frames), drawn as SVG and rendered on the server.
 
 #### Search
 
