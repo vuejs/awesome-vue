@@ -603,6 +603,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [Litlyx](https://litlyx.com) - AI-powered web analytics platform. Open-source alternative to Google Analytics 4 and Mixpanel.
 - [Fynk](https://fynk.com) - Contract creation, signing, and management platform.
 - [Beekeeper Studio](https://www.beekeeperstudio.io) - Cross-platform SQL editor and database client built with Vue.js and Electron, with a free open-source Community Edition.
+- [aiopsterm](https://github.com/TangGee/aiopsterm) - Cross-platform SSH, bastion, Dual-Pane SFTP, and AI operations terminal workspace built with Vue 3, TypeScript, and Electron.
 
 
 ### Apps/Websites
