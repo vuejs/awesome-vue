@@ -1484,6 +1484,7 @@ _Utilities not directly related to the UI_
 - [unplugin-vue-components](https://github.com/unplugin/unplugin-vue-components) - 📲 On-demand components auto importing for Vue.
 - [unplugin-auto-import](https://github.com/unplugin/unplugin-auto-import) - Auto import Vue APIs on-demand for Vite, Webpack and Rollup.
 - [vue3-websocket](https://github.com/muzychenka/vue3-websocket) - Validate incoming WebSocket data with Zod.
+- [vue-asyncx](https://github.com/xuyimingwork/vue-asyncx) - Semantic composable async utilities for Vue 3 & Vue 2.7 with automatic state naming, built-in race condition handling, and a plugin-based addon architecture.
 
 #### Typescript
 
