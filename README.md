@@ -982,6 +982,7 @@ _Tables / data grids_
 - [gp-grid](https://www.gp-grid.io) - TypeScript Vue3 data grid featuring slot-based virtual scrolling, no features paywalls, and zero runtime dependencies. 
 - [TinyPivot](https://tiny-pivot.com) - Lightweight Vue 3 data grid with pivot tables, charts, CSV/Excel export, and an optional AI data analyst.
 - [vtable-guild](https://github.com/parade0393/vtable-guild) - Vue 3 table with row and column virtualization, sorting, filtering, selection and an ant-design-vue compatible `columns` API. Ships with switchable ant-design-vue / element-plus theme presets.
+- [Jspreadsheet CE](https://github.com/jspreadsheet/ce) - Lightweight data grid with Excel-like controls, formulas and copy/paste from Excel. Vue 3 wrapper: `@jspreadsheet-ce/vue`.
 
 #### Notification
 
