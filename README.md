@@ -486,6 +486,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 - [Vue.js from scratch series](https://www.youtube.com/playlist?list=PLLhEJK7fQIxDWDJEyeT68wT8ZroODeRuw) on YouTube by Paris Nakita Kejser
 - [10 Quick-Fire Vue Interview Questions](https://medium.com/javascript-in-plain-english/10-quick-fire-vue-interview-questions-3c16d14a3b51)
 - [VueJS Admin Template](https://themeselection.com/vuejs-admin-template/) - Collection of awesome opens source and premium VueJS Admin Templates.
+- [Nuxt 3 Reached End of Life on 31 July 2026: What Actually Changes](https://vuetelemetry.com/articles/nuxt-3-end-of-life) - What end of life means for Nuxt 3 apps in production, why the date was pushed back, the official upgrade command and the codemods for moving to Nuxt 4.
 
 ### Courses
 
