@@ -192,7 +192,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 ### Newsletters
 
-- [Weekly Vue news](https://weekly-vue.news/) - A weekly newsletter with the most interesting Vue & Nuxt News, Tutorials, Projects, and Tools.
+- [VueDigest](https://vuedigest.com/subscribe) - A free weekly newsletter with curated Vue & Nuxt articles, releases, and conferences. Successor to Weekly Vue News.
 
 ### Job Portal
 
