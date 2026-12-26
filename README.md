@@ -1302,6 +1302,7 @@ _Display images_
 ##### File Upload
 
 - [vue-upload-component](https://github.com/lian-yue/vue-upload-component) - Vue upload component, Multi-file upload, Upload directory, Drag upload, Drag the directory. Supports Vue >= 2.0
+- [upup](https://github.com/DevinoSolutions/upup) - File uploader for Vue 3.4+ with drag and drop, camera, and import from Google Drive, OneDrive, Dropbox and Box. Uploads go straight to your own S3-compatible storage.
 
 ##### Context Menu
 
