@@ -917,6 +917,7 @@ _Set of admin template_
 #### Server-side rendering
 
 - [Nuxt.js](https://github.com/nuxt/nuxt.js) - Versatile Vue.js Framework.
+- [Resux](https://github.com/MahmoudAbdalrhmanMohamed/resux) - A Vue-style framework that ships no client JavaScript for pages that need none and resumes server HTML instead of re-running it.
 
 #### Static website generator
 
