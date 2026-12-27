@@ -876,6 +876,7 @@ _Set of components for mobile_
 - [mand-mobile](https://didi.github.io/mand-mobile) - A mobile UI toolkit, based on Vue.js 2, designed for financial scenes.
 - [NutUI](https://github.com/jdf2e/nutui/) - A Vue.js 2.0 UI Toolkit for Mobile Web
 - [Vy UI](https://vyui.dev) - Headless primitives and styled components for Vue Lynx, with a shadcn-style CLI for copying component source into your project.
+- [Mugsun UI](https://github.com/mugsun/mugsun-uniappx-ui) - Cross-platform UI component library built for uni-app x Vapor mode and TypeScript (151 components across iOS, Android, HarmonyOS, WeChat Mini Program & Web). [Live Demo](https://docs.mugsun.com/demo/)
 
 #### Component Collections
 
