@@ -890,6 +890,7 @@ _Set of components without layout system_
 - [TW Elemetns for Vue](https://tw-elements.com/docs/standard/integrations/vue-integration/) - Vue integration with Tailwind CSS - a free, open-source UI Kit
 - [Origin UI Vue](https://originui-vue.pages.dev/) - Beautiful UI components built with Tailwind CSS and Vue
 - [@todovue/tv-ui](https://github.com/TODOvue/tv-ui) - A customizable, accessibility-first UI component library for Vue 3. [Docs](https://ui.todovue.blog/)
+- [JINYIA-UI](https://github.com/JINYIA-UI/UI) - A modern Vue 3 UI component library featuring reusable components and a consistent design system. [Docs](https://www.jinyiaui.com/#/)
 
 #### Admin Template
 
