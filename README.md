@@ -1364,6 +1364,7 @@ _Handling of user events (scroll, click, key strike, ...)_
 - [piying-view](https://github.com/piying-org/piying-view) - Frontend Form Solution; strongly typed; Vue 3
 - [Formisch](https://formisch.dev/vue/guides/introduction/) - A form library with focus on performance, type safety and bundle size
 - [Formhaus](https://github.com/formhaus-dev/formhaus) - Forms from one JSON definition for Vue and React.
+- [SurveyJS](https://github.com/surveyjs/survey-library/tree/master/packages/survey-vue3-ui) - Dynamic forms and surveys for Vue 3 from a JSON definition, with theme adapters for Bootstrap and Material UI.
 
 ##### Validation
 
