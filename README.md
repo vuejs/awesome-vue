@@ -1638,6 +1638,7 @@ _Integrate with services or other frameworks_
 - [Vue Log Arsenal](https://github.com/MvdZon/Vue3-log-arsenal) - Lightweight Vue 3 plugin providing logging directives for easier debugging
 - [PocketMocker](https://github.com/tianchangNorth/pocket-mocker) - Visual, browser-based HTTP mocking tool for front-end apps. Intercepts fetch/XHR, supports SmartMock rules, delay/error simulation and works great when developing Vue apps.
 - [Poveste](https://github.com/poveste-dev/poveste) - Interactive component playgrounds powered by Vite. A drop-in fork of histoire, with Vue 3 and Nuxt support.
+- [VueTelemetry Hosting Picker](https://vuetelemetry.com/vue-nuxt-hosting-picker) - Free tool to compare hosting options for a Vue or Nuxt app (static site, SSR or containers) and see the plan prices.
 
 #### Inspect
 
