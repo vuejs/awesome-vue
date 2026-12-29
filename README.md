@@ -1293,6 +1293,7 @@ _Edit images_
 - [vue-img-cutter](https://github.com/acccccccb/vue-img-cutter) - A vue plugin for image cutting tool,it's very convenient to use.
 - [vue-picture-cropper](https://github.com/chengpeiquan/vue-picture-cropper) - A simple and easy-to-use picture cropping component for Vue 3.
 - [vue-polygon-cropper](https://github.com/TaTo30/vue-polygon-cropper) - A simple component to crop images in polygon shapes. [Demo](https://stackblitz.com/edit/vitejs-vite-urtqie?file=src%2FApp.vue)
+- [snapapp-annotate](https://github.com/founden-bot/snapapp-annotate) - Zero-dependency (24 KB) image annotation, numbered steps, crop, and irreversible redaction editor for Vue 3 and Nuxt. [Demo](https://snapapp.im/annotate/vue)
 
 _Display images_
 
