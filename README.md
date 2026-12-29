@@ -1282,6 +1282,7 @@ _Switch / on/off toggle / checkbox_
 - [vue-quilly](https://github.com/alekswebnet/vue-quilly) - 🪶 Tiny Vue 3 component, that helps to create Quill v2 based WYSIWYG editors.
 - [blok](https://github.com/JackUait/blok) - Headless block-based rich text editor with a Vue 3 adapter, outputs JSON instead of HTML.
 - [CyteEditor](https://github.com/cyte-editor/cyteeditor-examples) - Rich text editor SDK with Word/Excel paste fidelity, built-in snapshot & version comparison, and official adapters for Vue 3, Vue 2, React, Svelte, Angular, and Vanilla JS.
+- [slate-vue3](https://github.com/Guan-Erjia/slate-vue3) - slate-vue3 is a highly customizable rich text framework with forked slate-react. [Demo](https://guan-erjia.github.io/slate-vue3)
 
 ##### Image Manipulation
 
