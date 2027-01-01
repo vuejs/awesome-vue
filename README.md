@@ -1115,6 +1115,7 @@ _Display non-editable events in a Calendar_
 - [vue-super-player](https://github.com/Jabo2017/vue-super-player) - Multi-kernel video player component for Vue 3 (native / HLS / FLV / Aliplayer).
 - [vue-use-sound](https://github.com/vueuse/sound) - A Vue Hook for playing sound effects.
 - [Vue-Player](https://github.com/display-design-studio/vue-player) - Lightweight, customizable, and easy-to-implement vue video player.
+- [metronome-core](https://github.com/jnicolasgomez/metronome-core) - Precise Web Audio API metronome with lookahead scheduling, configurable accents, and a reactive Vue 3 composable (`useMetronome`).
 
 #### Infinite Scroll
 
